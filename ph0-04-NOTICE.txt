@@ -1,0 +1,11 @@
+GoSpeedPDF (working name) is built on the following open-source project.
+
+PDF Toolkit (Pdf_Tools), by Chaitanya Naidu (GitHub: Karna14314)
+Source: https://github.com/Karna14314/Pdf_Tools (release v1.3.225)
+Licence: Apache License, Version 2.0 (full text in the LICENSE file of this repository)
+
+This project modifies that source. The modifications include: removing the original name, icons,
+store graphics and publishing workflows; the new app name, documentation, rules and build setup.
+Each file changed from the original says so in its history.
+
+Other libraries and their licences are listed in docs/licenses.md.
